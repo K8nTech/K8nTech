@@ -9,7 +9,9 @@ int main() {
   }
 
 void aboutMe() { 
-  printf("Name: Katelyn"); 
+  printf("Name: Katelyn Ho");
+  printf("Languages: C/C++, C#, Python, JavaScript, mySQL, PL/SQL, Java");
+  printf("I like to build cool things :D");
   }
 ```
 

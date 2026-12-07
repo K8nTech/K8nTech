@@ -1,3 +1,4 @@
+```
 #include <stdio.h>
 
 void aboutMe(); 
@@ -10,5 +11,6 @@ int main() {
 void aboutMe() { 
   printf("Name: Katelyn"); 
   }
+```
 
 

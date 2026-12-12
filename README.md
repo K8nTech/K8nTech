@@ -7,7 +7,7 @@ namespace GitHubIntro
     {
         static void AboutMe()
         {
-            Console.WriteLine("Name: Katelyn Ho");
+            Console.WriteLine("Welcome to my profile! My name is Katelyn Ho.");
             Console.WriteLine("Languages: C/C++, C#, Python, JavaScript, mySQL, PL/SQL, Java");
             Console.WriteLine("I like to build cool things :D");
         }
